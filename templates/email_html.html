@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lamaran Pekerjaan</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background-color: #f4f6f9;
+      margin: 0;
+      padding: 0;
+      color: #333333;
+    }
+    .wrapper {
+      max-width: 640px;
+      margin: 30px auto;
+      background-color: #ffffff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    }
+    .header {
+      background: linear-gradient(135deg, #1a73e8, #0d47a1);
+      padding: 36px 40px;
+      text-align: center;
+    }
+    .header h1 {
+      color: #ffffff;
+      margin: 0;
+      font-size: 24px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+    .header p {
+      color: #c9d9f8;
+      margin: 8px 0 0;
+      font-size: 14px;
+    }
+    .body {
+      padding: 36px 40px;
+      line-height: 1.75;
+      font-size: 15px;
+    }
+    .body p {
+      margin: 0 0 16px;
+    }
+    .highlight {
+      color: #1a73e8;
+      font-weight: 600;
+    }
+    .info-card {
+      background-color: #f0f4ff;
+      border-left: 4px solid #1a73e8;
+      border-radius: 6px;
+      padding: 16px 20px;
+      margin: 24px 0;
+    }
+    .info-card table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    .info-card td {
+      padding: 4px 0;
+      vertical-align: top;
+    }
+    .info-card td:first-child {
+      color: #666;
+      width: 130px;
+      white-space: nowrap;
+    }
+    .info-card td:last-child {
+      font-weight: 500;
+      color: #222;
+    }
+    .info-card a {
+      color: #1a73e8;
+      text-decoration: none;
+    }
+    .cta {
+      text-align: center;
+      margin: 28px 0;
+    }
+    .cta a {
+      background-color: #1a73e8;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 12px 32px;
+      border-radius: 6px;
+      font-size: 15px;
+      font-weight: 600;
+      display: inline-block;
+    }
+    .footer {
+      background-color: #f4f6f9;
+      padding: 20px 40px;
+      text-align: center;
+      font-size: 12px;
+      color: #888;
+      border-top: 1px solid #e0e0e0;
+    }
+    .footer a {
+      color: #1a73e8;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="header">
+      <h1>Lamaran Pekerjaan</h1>
+      <p>Posisi: {{APPLICANT_POSITION}}</p>
+    </div>
+
+    <div class="body">
+      <p>Yth. Tim HRD / Rekrutmen<br/>
+      <strong class="highlight">{{COMPANY_NAME}}</strong></p>
+
+      <p>Dengan hormat,</p>
+
+      <p>
+        Perkenalkan, saya <strong>{{APPLICANT_NAME}}</strong>. Saya tertarik untuk bergabung dengan
+        <strong>{{COMPANY_NAME}}</strong> sebagai <strong class="highlight">{{APPLICANT_POSITION}}</strong>.
+        Setelah mempelajari profil perusahaan Anda, saya yakin pengalaman dan keahlian yang saya miliki
+        dapat memberikan kontribusi nyata bagi perkembangan tim.
+      </p>
+
+      <p>
+        Bersama email ini, saya lampirkan <strong>Curriculum Vitae (CV)</strong> saya sebagai bahan
+        pertimbangan. Saya sangat antusias untuk berdiskusi lebih lanjut mengenai bagaimana saya
+        dapat berkontribusi di <strong>{{COMPANY_NAME}}</strong>.
+      </p>
+
+      <div class="info-card">
+        <table>
+          <tr>
+            <td>Nama</td>
+            <td>: {{APPLICANT_NAME}}</td>
+          </tr>
+          <tr>
+            <td>Posisi Dilamar</td>
+            <td>: {{APPLICANT_POSITION}}</td>
+          </tr>
+          <tr>
+            <td>Telepon / WA</td>
+            <td>: {{APPLICANT_PHONE}}</td>
+          </tr>
+          {{#if APPLICANT_EMAIL}}
+          <tr>
+            <td>Email</td>
+            <td>: <a href="mailto:{{SENDER_EMAIL}}">{{SENDER_EMAIL}}</a></td>
+          </tr>
+          {{/if}}
+          {{#if APPLICANT_LINKEDIN}}
+          <tr>
+            <td>LinkedIn</td>
+            <td>: <a href="{{APPLICANT_LINKEDIN}}">{{APPLICANT_LINKEDIN}}</a></td>
+          </tr>
+          {{/if}}
+          {{#if APPLICANT_PORTFOLIO}}
+          <tr>
+            <td>Portfolio</td>
+            <td>: <a href="{{APPLICANT_PORTFOLIO}}">{{APPLICANT_PORTFOLIO}}</a></td>
+          </tr>
+          {{/if}}
+          {{#if APPLICANT_GITHUB}}
+          <tr>
+            <td>GitHub</td>
+            <td>: <a href="{{APPLICANT_GITHUB}}">{{APPLICANT_GITHUB}}</a></td>
+          </tr>
+          {{/if}}
+        </table>
+      </div>
+
+      <p>
+        Saya terbuka untuk proses seleksi lebih lanjut, baik wawancara tatap muka maupun daring,
+        sesuai dengan jadwal yang paling nyaman bagi Anda.
+      </p>
+
+      <p>
+        Demikian surat lamaran ini saya sampaikan. Atas perhatian dan kesempatan yang diberikan,
+        saya ucapkan terima kasih.
+      </p>
+
+      <p>Hormat saya,<br/>
+      <strong>{{APPLICANT_NAME}}</strong><br/>
+      <a href="mailto:{{SENDER_EMAIL}}">{{SENDER_EMAIL}}</a> &bull; {{APPLICANT_PHONE}}</p>
+    </div>
+
+    <div class="footer">
+      Email ini beserta lampiran CV dikirimkan secara langsung oleh pelamar.<br/>
+      Jika Anda memiliki pertanyaan, silakan balas email ini atau hubungi
+      <a href="mailto:{{SENDER_EMAIL}}">{{SENDER_EMAIL}}</a>.
+    </div>
+  </div>
+</body>
+</html>

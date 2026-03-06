@@ -1,0 +1,29 @@
+Yth. Tim HRD / Rekrutmen
+{{COMPANY_NAME}}
+
+Dengan hormat,
+
+Perkenalkan, saya {{APPLICANT_NAME}}. Saya tertarik untuk bergabung dengan {{COMPANY_NAME}}
+sebagai {{APPLICANT_POSITION}}. Setelah mempelajari profil perusahaan Anda, saya yakin
+bahwa pengalaman dan keahlian saya dapat memberikan kontribusi yang berarti.
+
+Bersama email ini, saya lampirkan CV saya sebagai bahan pertimbangan. Saya sangat
+antusias untuk berdiskusi lebih lanjut mengenai peluang bergabung dengan tim Anda.
+
+--- DATA PELAMAR ---
+Nama           : {{APPLICANT_NAME}}
+Posisi Dilamar : {{APPLICANT_POSITION}}
+Telepon / WA   : {{APPLICANT_PHONE}}
+Email          : {{SENDER_EMAIL}}
+LinkedIn       : {{APPLICANT_LINKEDIN}}
+Portfolio      : {{APPLICANT_PORTFOLIO}}
+GitHub         : {{APPLICANT_GITHUB}}
+
+Saya terbuka untuk proses seleksi lebih lanjut, baik wawancara tatap muka maupun daring,
+sesuai dengan jadwal yang paling nyaman bagi Anda.
+
+Atas perhatian dan kesempatan yang diberikan, saya ucapkan terima kasih.
+
+Hormat saya,
+{{APPLICANT_NAME}}
+{{SENDER_EMAIL}} | {{APPLICANT_PHONE}}
